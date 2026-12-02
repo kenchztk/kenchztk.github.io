@@ -2,8 +2,8 @@
 layout: post
 title:  windows clone(from ssd to NVMe)
 date:   2024-02-24 07:54:02
-categories: windows
-tags: windows
+categories: 计算机
+tags: 操作系统
 ---
 
 * content
